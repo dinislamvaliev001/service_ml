@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  # Сервис обучения
+  training:
+    build:
+      context: ./ml_training_service
+      dockerfile: Dockerfile.training
+    container_name: training_service_container
+    env_file: ./ml_training_service/.env.docker
+    volumes:
+      # Прокидываем общую папку данных внутрь контейнера
+      - ./shared_ml_data:/app/shared_data
+    # command: ["python", "-m", "src.training_service.train"] # Можно явно указать команду, но CMD в Dockerfile тоже сработает
+
+  # Сервис инференса (API)
+  inference:
+    build:
+      context: ./ml_inference_service
+      dockerfile: Dockerfile.inference
+    container_name: inference_service_container
+    ports:
+      - "8000:8000"
+    env_file: ./ml_inference_service/.env.docker
+    volumes:
+      # Прокидываем ту же самую папку данных
+      - ./shared_ml_data:/app/shared_data
+    depends_on:
+      - training # Зависит от обучения, но не ждет его завершения для старта
+    restart: always # Важно: автоматически перезапускать, если сервис упадет
+    # command: ["uvicorn", "src.inference_service.main:app", "--host", "0.0.0.0", "--port", "8000"] # Можно явно указать команду

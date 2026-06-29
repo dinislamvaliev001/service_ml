@@ -1,0 +1,390 @@
+[
+    {
+        "model_name": "mark_churn_v1.0_20260215155649.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-15T15:56:49.244418",
+        "metrics": {
+            "training_metrics": {
+                "AuPR": 0.7506802420284624,
+                "AuROC": 0.8983047439359002,
+                "Balanced Accuracy": 0.7576938714262845,
+                "Brier loss": 0.09440449643870479,
+                "Brier loss weight": 0.16751138420267667,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Log loss": 0.308202943038908,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "F1": 0.647316384180791
+            },
+            "validation_metrics": {
+                "AuPR": 0.7258244805525335,
+                "AuROC": 0.8863879656280308,
+                "Balanced Accuracy": 0.7447394624081456,
+                "Brier loss": 0.09939432949256131,
+                "Brier loss weight": 0.17731679363838196,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Log loss": 0.323266297946199,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "F1": 0.625706997892869
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260215155649.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260224164028.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-24T16:40:28.831194",
+        "metrics": {
+            "training_metrics": {
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260224164028.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260224173626.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-24T17:36:26.291546",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983047439359002,
+                "AuPR": 0.7506802420284624,
+                "Balanced Accuracy": 0.7576938714262845,
+                "F1": 0.647316384180791,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "AuROC": 0.8863879656280308,
+                "AuPR": 0.7258244805525335,
+                "Balanced Accuracy": 0.7447394624081456,
+                "F1": 0.625706997892869,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260224173626.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260224192044.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-24T19:20:44.153333",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983047439359002,
+                "AuPR": 0.7506802420284624,
+                "Balanced Accuracy": 0.7576938714262845,
+                "F1": 0.647316384180791,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "AuROC": 0.8863879656280308,
+                "AuPR": 0.7258244805525335,
+                "Balanced Accuracy": 0.7447394624081456,
+                "F1": 0.625706997892869,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260224192044.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260225220451.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-25T22:04:51.251123",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983964100081472,
+                "AuPR": 0.7510061216404038,
+                "Balanced Accuracy": 0.7574669276552073,
+                "F1": 0.6471101057939257,
+                "Lift": 4.060649528961221,
+                "Lloss&Brier": 0.3025587794633513,
+                "Brier loss weight": 0.16745357774198055,
+                "Log loss weight": 0.5120470068120321,
+                "Focal loss": 0.16992839103940366,
+                "Log loss": 0.3080591798503422,
+                "Brier loss": 0.09434984624385834
+            },
+            "validation_metrics": {
+                "AuROC": 0.8864017140322913,
+                "AuPR": 0.7260439142371117,
+                "Balanced Accuracy": 0.7447419176550112,
+                "F1": 0.6261391420315626,
+                "Lift": 3.9660549751042304,
+                "Lloss&Brier": 0.3189481710432342,
+                "Brier loss weight": 0.1773172952234745,
+                "Log loss weight": 0.5427902601215125,
+                "Focal loss": 0.1801872588106455,
+                "Log loss": 0.3232293936215575,
+                "Brier loss": 0.09937763959169388
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260225220451.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260226185738.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-26T18:57:38.991563",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983047439359002,
+                "AuPR": 0.7506802420284624,
+                "Balanced Accuracy": 0.7576938714262845,
+                "F1": 0.647316384180791,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "AuROC": 0.8863879656280308,
+                "AuPR": 0.7258244805525335,
+                "Balanced Accuracy": 0.7447394624081456,
+                "F1": 0.625706997892869,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260226185738.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260226194212.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-26T19:42:12.861502",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983047439359002,
+                "AuPR": 0.7506802420284624,
+                "Balanced Accuracy": 0.7576938714262845,
+                "F1": 0.647316384180791,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "AuROC": 0.8863879656280308,
+                "AuPR": 0.7258244805525335,
+                "Balanced Accuracy": 0.7447394624081456,
+                "F1": 0.625706997892869,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260226194212.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260228154850.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-28T15:48:50.627188",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983047439359002,
+                "AuPR": 0.7506802420284624,
+                "Balanced Accuracy": 0.7576938714262845,
+                "F1": 0.647316384180791,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "AuROC": 0.8863879656280308,
+                "AuPR": 0.7258244805525335,
+                "Balanced Accuracy": 0.7447394624081456,
+                "F1": 0.625706997892869,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260228154850.joblib"
+    },
+    {
+        "model_name": "mark_churn_v1.0_20260228163231.joblib",
+        "version": "1.0",
+        "creation_date": "2026-02-28T16:32:31.423336",
+        "metrics": {
+            "training_metrics": {
+                "AuROC": 0.8983047439359002,
+                "AuPR": 0.7506802420284624,
+                "Balanced Accuracy": 0.7576938714262845,
+                "F1": 0.647316384180791,
+                "Lift": 4.053285868723331,
+                "Lloss&Brier": 0.30267061875713624,
+                "Brier loss weight": 0.16751138420267667,
+                "Log loss weight": 0.512275432345851,
+                "Focal loss": 0.1700044576141145,
+                "Log loss": 0.308202943038908,
+                "Brier loss": 0.09440449643870479
+            },
+            "validation_metrics": {
+                "AuROC": 0.8863879656280308,
+                "AuPR": 0.7258244805525335,
+                "Balanced Accuracy": 0.7447394624081456,
+                "F1": 0.625706997892869,
+                "Lift": 3.9603264411970027,
+                "Lloss&Brier": 0.31895841606768865,
+                "Brier loss weight": 0.17731679363838196,
+                "Log loss weight": 0.54283743426428,
+                "Focal loss": 0.18020306162812796,
+                "Log loss": 0.323266297946199,
+                "Brier loss": 0.09939432949256131
+            },
+            "hyperparameters": {
+                "classifier__subsample": 0.8,
+                "classifier__scale_pos_weight": 1,
+                "classifier__n_estimators": 1200,
+                "classifier__min_child_weight": 5,
+                "classifier__max_depth": 5,
+                "classifier__learning_rate": 0.01,
+                "classifier__gamma": 1,
+                "classifier__colsample_bytree": 0.8
+            }
+        },
+        "path": "models/mark_churn_v1.0_20260228163231.joblib"
+    }
+]

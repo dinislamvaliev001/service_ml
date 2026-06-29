@@ -1,0 +1,27 @@
+# Используем Python 3.10, чтобы совпадало с uv.lock
+FROM python:3.10-slim
+
+WORKDIR /app
+ENV PYTHONPATH=/app
+
+# Устанавливаем uv
+RUN pip install --no-cache-dir uv
+
+# Копируем только manifests
+COPY pyproject.toml uv.lock ./
+
+# Копируем исходники до установки, чтобы uv видел пакет
+COPY src/ ./src/
+
+# Копируем README (если в pyproject.toml указан)
+# COPY README.md ./README.md
+
+# # (Опционально) если нужны данные и регистр для сборки
+# COPY data/ ./data/
+# COPY model_registry/ ./model_registry/
+
+# Устанавливаем зависимости + проект как editable
+RUN uv pip install --system -e .
+
+# Запуск training как python module
+CMD ["python", "-m", "src.training_service.train"]

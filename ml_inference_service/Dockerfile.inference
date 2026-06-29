@@ -1,0 +1,24 @@
+FROM python:3.10-slim
+
+WORKDIR /app
+ENV PYTHONPATH=/app
+
+# Устанавливаем uv
+RUN pip install --no-cache-dir uv
+
+# Копируем manifests
+COPY pyproject.toml uv.lock ./
+
+# Копируем исходники до установки
+COPY src/ ./src/
+
+# Копируем данные и регистр (если нужны)
+# COPY data/ ./data/
+# COPY model_registry/ ./model_registry/
+
+# Устанавливаем зависимости + проект как editable
+RUN uv pip install --system -e .
+
+# Запуск inference
+# CMD ["python", "-m", "src.inference_service.app"]
+CMD ["uvicorn", "src.inference_service.main:app", "--host", "0.0.0.0", "--port", "8000"]
